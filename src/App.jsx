@@ -1,5 +1,4 @@
 import "./App.css";
-import DaisyNav from "./Components/DaisyNav/DaisyNav";
 import NavBar from "./Components/NavBar/NavBar";
 
 function App() {
@@ -7,7 +6,6 @@ function App() {
     <>
       <header>
         <NavBar></NavBar>
-        <DaisyNav></DaisyNav>
       </header>
       <main></main>
     </>
